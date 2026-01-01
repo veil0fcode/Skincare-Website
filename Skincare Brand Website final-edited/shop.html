@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUTIS</title>
+    <link rel="stylesheet" href="style.css">
+     <!-- Remix Icon CDN Link -->
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"/>   
+     <!-- Goggle Fonts Link for 'Cormorant Garamond' font -->
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+</style>
+<!--Goggle fonts link for 'Inter' font -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+    
+</head>
+<body>
+    <!-- Navbar Section starts -->
+    <nav>
+        <div class="logo">
+            <h1>CUTIS</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="science.html">science</a></li>
+            <li><a href="about.html">about</a></li>
+        </ul>
+       
+        <div class="nav-icons">
+            <i class="ri-search-line"></i>
+            <i class="ri-shopping-bag-line"></i>
+        </div>
+    </nav>
+    <!-- Navbar Section ends -->
+    
+      <!-- Page Header -->
+    <section class="page-header">
+        <h1>Shop All Products</h1>
+        <p>Clinical-grade formulations developed with leading dermatologists. Each product is meticulously crafted to deliver transformative results.</p>
+        <div class="routine-builder">
+            <a href="#">Not sure what to choose? Build your routine →</a>
+        </div>
+    </section>
+
+    
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="filter-top">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="cleansers">Cleansers</button>
+                <button class="filter-btn" data-filter="serums">Serums</button>
+                <button class="filter-btn" data-filter="moisturizers">Moisturizers</button>
+                <button class="filter-btn" data-filter="treatments">Treatments</button>
+            </div>
+            <select class="sort-dropdown" id="sortDropdown">
+                <option value="featured">SORT BY: FEATURED</option>
+                <option value="price-low">PRICE: LOW TO HIGH</option>
+                <option value="price-high">PRICE: HIGH TO LOW</option>
+                <option value="newest">NEWEST</option>
+            </select>
+        </div>
+        <div class="concern-filters">
+            <div class="concern-filter">
+                <input type="checkbox" id="acne" name="concern">
+                <label for="acne">Acne</label>
+            </div>
+            <div class="concern-filter">
+                <input type="checkbox" id="dryness" name="concern">
+                <label for="dryness">Dryness</label>
+            </div>
+            <div class="concern-filter">
+                <input type="checkbox" id="aging" name="concern">
+                <label for="aging">Aging</label>
+            </div>
+            <div class="concern-filter">
+                <input type="checkbox" id="sensitive" name="concern">
+                <label for="sensitive">Sensitive Skin</label>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Info -->
+    <div class="results-info">
+        <span id="resultsCount">Showing 12 of 12 products</span>
+    </div>
+
+
+
+     <!-- Product Grid -->
+    <section class="product-grid" id="productGrid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="serums" data-price="68">
+            <div class="product-image">
+                <div class="product-badge bestseller">Bestseller</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Radiance Renewal Serum</h3>
+                    <p>15% Vitamin C complex with ferulic acid. Brightens, evens tone, and protects against environmental damage.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Serum</div>
+                <div class="product-name">Radiance Renewal Serum</div>
+                <div class="product-description">Vitamin C formula for brightening and evening skin tone</div>
+                <div class="product-price">$68.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="cleansers" data-price="42">
+            <div class="product-image">
+                <div class="product-badge new">New</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Botanical Purifying Gel</h3>
+                    <p>Gentle, pH-balanced cleanser with prebiotics. Removes impurities while supporting skin's microbiome.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Cleanser</div>
+                <div class="product-name">Botanical Purifying Gel</div>
+                <div class="product-description">pH-balanced formula that purifies without stripping</div>
+                <div class="product-price">$42.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="moisturizers" data-price="85">
+            <div class="product-image">
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Hydra-Repair Night Cream</h3>
+                    <p>Rich peptide complex with ceramides. Intensive overnight treatment for visible renewal and firmness.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Moisturizer</div>
+                <div class="product-name">Hydra-Repair Night Cream</div>
+                <div class="product-description">Rich cream with peptides for overnight renewal</div>
+                <div class="product-price">$85.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="treatments" data-price="95">
+            <div class="product-image">
+                <div class="product-badge">Clinically Proven</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Retinol Renewal Complex</h3>
+                    <p>0.5% encapsulated retinol with squalane. Advanced time-release formula minimizes irritation.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Treatment</div>
+                <div class="product-name">Retinol Renewal Complex</div>
+                <div class="product-description">Advanced retinol treatment for visible anti-aging results</div>
+                <div class="product-price">$95.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="serums" data-price="72">
+            <div class="product-image">
+                <div class="product-badge">Fragrance-Free</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Hyaluronic Hydration Boost</h3>
+                    <p>Multi-weight hyaluronic acid (3 molecular sizes). Delivers hydration at every skin layer.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Serum</div>
+                <div class="product-name">Hyaluronic Hydration Boost</div>
+                <div class="product-description">Multi-weight hyaluronic acid for deep hydration</div>
+                <div class="product-price">$72.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="moisturizers" data-price="58">
+            <div class="product-image">
+                <div class="product-badge">Dermatologist Tested</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Daily Defense SPF 50</h3>
+                    <p>Mineral sunscreen with antioxidants. Lightweight, non-greasy protection against UVA/UVB rays.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Moisturizer</div>
+                <div class="product-name">Daily Defense SPF 50</div>
+                <div class="product-description">Lightweight sunscreen with antioxidant protection</div>
+                <div class="product-price">$58.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="treatments" data-price="78">
+            <div class="product-image">
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Niacinamide Balancing Serum</h3>
+                    <p>10% niacinamide with zinc. Regulates sebum, minimizes pores, and strengthens skin barrier.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Treatment</div>
+                <div class="product-name">Niacinamide Balancing Serum</div>
+                <div class="product-description">Pore-refining treatment for balanced, clear skin</div>
+                <div class="product-price">$78.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="cleansers" data-price="38">
+            <div class="product-image">
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Micellar Cleansing Water</h3>
+                    <p>Gentle micellar technology with rose water. Removes makeup and impurities without rinsing.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Cleanser</div>
+                <div class="product-name">Micellar Cleansing Water</div>
+                <div class="product-description">No-rinse formula for gentle, effective cleansing</div>
+                <div class="product-price">$38.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-card" data-category="treatments" data-price="88">
+            <div class="product-image">
+                <div class="product-badge new">New</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Peptide Eye Renewal</h3>
+                    <p>Advanced peptide complex for delicate eye area. Targets dark circles, puffiness, and fine lines.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Treatment</div>
+                <div class="product-name">Peptide Eye Renewal</div>
+                <div class="product-description">Targeted treatment for brighter, firmer eye area</div>
+                <div class="product-price">$88.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="product-card" data-category="serums" data-price="92">
+            <div class="product-image">
+                <div class="product-badge bestseller">Bestseller</div>
+                [Product Image]
+                <div class="quick-view">
+                    <h3>Alpha Hydroxy Renewal</h3>
+                    <p>10% AHA complex (glycolic + lactic acid). Weekly treatment for smoother, more radiant skin.</p>
+                    <button class="quick-view-btn">View Full Details</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <div class="product-category">Serum</div>
+                <div class="product-name">Alpha Hydroxy Renewal</div>
+                <div class="product-description">Exfoliating treatment for refined texture and glow</div>
+                <div class="product-price">$92.00</div>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section> 
+        <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                  <ul>
+                    <li><b>Shop</b></li>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">Cleansers</a></li>
+                    <li><a href="#">Serums</a></li>
+                    <li><a href="#">Moisturisers</a></li>
+                    <li><a href="#">Treatments</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <ul>
+                    <li><b>About</b></li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Science</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Journal</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <ul>
+                    <li><b>Support</b></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <ul>
+                    <li><b>Follow</b></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 CUTIS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
